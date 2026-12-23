@@ -3,12 +3,12 @@
     <template id="base_baur_report_invoice_document_inherit" inherit_id="account.report_invoice_document">
         <xpath expr="//t[@t-set='address']" position="before">
                 <div class="row address" style="margin-top:-40px;">
-                    <div class="col-4"><img class="img-fluid" src="/web/image/644-2ae27e1e/baur_logo_sz.png" style="width:100px;"/></div>
+                    <div class="col-3"><img class="img-fluid" src="/web/image/644-2ae27e1e/baur_logo_sz.png" style="width:100px;"/></div>
                     <div class="col-4" style="line-height: 1.2;"><span>
-                            <p><span style="font-weight:bold;">BAUR Insektenschutz AG</span><br/>Eichenweg 11<br/>3628 Uttigen<br/></p>
+                            <p><span style="font-weight:bold;">BAUR Insektenschutz AG</span><br/>Jungfraustrasse 31<br/>3661 Uetendorf<br/></p>
                         </span></div>
-                    <div class="col-4" style="line-height: 1.2;">
-                        <p>Tel.        033 345 07 77<br/>Mail       info@baur-uttigen.ch<br/>Web      www.baur-uttigen.ch<br/>MWST  CHE-279.642.932 MWST</p>
+                    <div class="col-5" style="line-height: 1.2;">
+                        <p>Tel.        033 345 07 77<br/>Mail       info@baur-insektenschutz.ch<br/>Web      www.baur-insektenschutz.ch<br/>MWST  CHE-279.642.932 MWST</p>
                     </div>
                 </div>
                 <br/>

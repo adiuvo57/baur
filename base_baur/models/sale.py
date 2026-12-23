@@ -226,7 +226,7 @@ class SaleOrderTemplate(models.Model):
     abholung = fields.Boolean(string="Show Abholung")
     abholung_sep = fields.Char(default="Abholung")
     abholung_label = fields.Char(default="Abholung:")
-    abholung_text = fields.Text(string="Abholung Text", default="ab Werkstatt, Uttigen")
+    abholung_text = fields.Text(string="Abholung Text", default="ab Werkstatt, Uetendorf")
     preise_sonderfarben = fields.Boolean(string="Show Preise Sonderfarben")
     preise_sonderfarben_sep = fields.Char(default="Preise Sonderfarben")
     preise_sonderfarben_label = fields.Char(default="Preise Sonderfarben:")
@@ -297,7 +297,7 @@ class SaleOrder(models.Model):
     abholung = fields.Boolean(string="Show Abholung")
     abholung_sep = fields.Char(default="Abholung")
     abholung_label = fields.Char(default="Abholung:")
-    abholung_text = fields.Text(string="Abholung Text", default="ab Werkstatt, Uttigen")
+    abholung_text = fields.Text(string="Abholung Text", default="ab Werkstatt, Uetendorf")
     preise_sonderfarben = fields.Boolean(string="Show Preise Sonderfarben")
     preise_sonderfarben_sep = fields.Char(default="Preise Sonderfarben")
     preise_sonderfarben_label = fields.Char(default="Preise Sonderfarben:")
@@ -355,7 +355,7 @@ class SaleOrder(models.Model):
             if record.termin:
                 record.termin_text = "nach Vereinbarung"
             if record.abholung:
-                record.abholung_text = "ab Werkstatt, Uttigen"
+                record.abholung_text = "ab Werkstatt, Uetendorf"
             if record.preise_sonderfarben:
                 record.preise_sonderfarben_text = "gültig 4 Wochen"
             if record.x_studio_preise_inkl_montage:
